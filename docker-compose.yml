@@ -26,7 +26,7 @@ services:
       retries: 30
 
   redis:
-    image: redis:8.10.3-alpine
+    image: redis:8.12.0-alpine
     # Append-only persistence: queued jobs survive a Redis restart (tech-stack.md, "Queue consistency").
     command: ["redis-server", "--appendonly", "yes"]
     ports:
