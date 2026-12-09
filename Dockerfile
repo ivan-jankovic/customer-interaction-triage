@@ -3,7 +3,7 @@
 # Runtime stage: production dependencies and dist/ only, run as the non-root `node` user.
 # Pinned to an exact Node 24 release on a fixed Alpine version; Dependabot (docker) keeps it current.
 
-FROM node:24.22.3-alpine3.24 AS build
+FROM node:24.23.0-alpine3.24 AS build
 WORKDIR /app
 COPY package.json package-lock.json ./
 RUN npm ci --ignore-scripts
@@ -11,7 +11,7 @@ COPY tsconfig.json tsconfig.build.json ./
 COPY src ./src
 RUN npm run build
 
-FROM node:24.22.3-alpine3.24 AS runtime
+FROM node:24.23.0-alpine3.24 AS runtime
 ENV NODE_ENV=production
 WORKDIR /app
 COPY package.json package-lock.json ./
