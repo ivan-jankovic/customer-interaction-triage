@@ -55,31 +55,31 @@
     "eval:check": "tsx eval/check.ts"
   },
   "dependencies": {
-    "@anthropic-ai/sdk": "^1.10.0",
+    "@anthropic-ai/sdk": "^1.17.0",
     "@fastify/cookie": "^11.1.5",
     "@fastify/formbody": "^9.0.2",
     "@fastify/type-provider-json-schema-to-ts": "^5.0.1",
     "ajv": "^8.20.0",
     "ajv-formats": "^3.0.1",
-    "bullmq": "^6.7.8",
+    "bullmq": "^6.7.12",
     "fastify": "^5.12.8",
-    "ioredis": "^6.0.0",
+    "ioredis": "^6.1.1",
     "json-schema-to-ts": "^3.1.1",
     "kysely": "^0.29.9",
     "pg": "^8.23.1"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@types/node": "^24.19.2",
+    "@types/node": "^24.19.4",
     "@types/pg": "^8.23.1",
     "@typescript/native": "npm:typescript@^7.0.2",
-    "audit-ci": "^7.1.0",
-    "eslint": "^10.15.0",
-    "eslint-config-prettier": "^10.1.8",
-    "prettier": "^3.10.1",
+    "audit-ci": "^7.1.1",
+    "eslint": "^10.16.0",
+    "eslint-config-prettier": "^10.1.9",
+    "prettier": "^3.10.2",
     "tsx": "^4.23.15",
     "typescript": "npm:@typescript/typescript6@^6.0.2",
-    "typescript-eslint": "^8.73.0",
-    "vitest": "^5.1.1"
+    "typescript-eslint": "^8.74.0",
+    "vitest": "^5.1.2"
   }
 }
